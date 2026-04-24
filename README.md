@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Eventor - Next.js Booking System
 
-## Getting Started
+A production-ready Dynamic Event Management and Booking System built completely within Next.js App Router (Full-Stack).
 
-First, run the development server:
+## Core Technologies
+- **Next.js**: App Router for advanced layouts and Server Components.
+- **Tailwind CSS v4**: Utility-first CSS configured inline for glassmorphism styling and custom themes.
+- **TypeScript**: Ensuring end-to-end type safety.
+- **Zustand**: Client-side state hydration matching server configuration.
+- **React Hook Form + Zod**: Complex dynamic validation for Event mutations.
+- **Jose**: Standardized Edge-compatible JWT execution module.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## SSR vs ISR Justification
+To implement robust event capacities correctly, **SSR (Server-Side Rendering) was strictly utilized over ISR (Incremental Static Regeneration) on targeted routes**. 
+The Event details page (`/events/[id]`) implements `force-dynamic` rendering.
+- *Why?* The available booking count (`bookedSlots` vs `maxAttendees`) changes constantly in real-time as users concurrently book. Serving an ISR cached version may falsely inform users there are openings for an event that has actually sold out. SSR guarantees the UI immediately reflects the server's snapshot preventing race conditions or checkout interruptions. Conversely, the root dashboard `/` uses standard server fetching because showing a slight staleness to general site visitors is an acceptable UI/UX trade-off for performance. 
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Auth Flow
+The authentication system entirely protects the application state using **Mock JWTs** managed over `HttpOnly` cookies.
+1. When a user creates an account (`/signup`) or authenticates (`/login`), the Route Handler generates a payload signed via `jose` and embeds it securely onto the `token` cookie.
+2. `src/middleware.ts` intercepts all Next.js App router navigation loops and enforces authorization before evaluating protected routes.
+3. Once SSR execution begins in `src/app/layout.tsx`, the cookie token is decrypted and explicitly dehydrated into a Zustand client-cache via `<AuthProvider>` so that Client components can dynamically mutate the layout (e.g. Navigation icons, dropdowns) seamlessly without flashes of unauthenticated content.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Setup Instructions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Install Dependencies**
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. **Run Development Server**
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Testing**
+   The application maintains a minimal comprehensive unit/integration Jest environment wrapper over React Testing library.
+   ```bash
+   npm run test
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Note: A `mock-data.json` file is generated locally to persist updates and mock an integrated SQL connection. 

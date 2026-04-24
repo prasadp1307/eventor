@@ -1,0 +1,434 @@
+{
+  "users": [
+    {
+      "id": "usr_7xew4ut",
+      "name": "PRASAD",
+      "email": "haka@daka.com",
+      "password": "haka@12345"
+    },
+    {
+      "id": "usr_d32vc2f",
+      "name": "Rushi ",
+      "email": "rush@puish.com",
+      "password": "12345678"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1",
+      "title": "Global Tech Summit 2026",
+      "description": "Join the largest tech conference focusing on AI and Next-gen web development.",
+      "date": "2026-04-28T14:24:37.291Z",
+      "location": "San Francisco, CA",
+      "maxAttendees": 500,
+      "bookedSlots": 151,
+      "creatorId": "sys",
+      "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87",
+      "category": "Technology"
+    },
+    {
+      "id": "evt_2",
+      "title": "Design Systems Workshop",
+      "description": "Learn how to build scalable design systems from industry experts.",
+      "date": "2026-05-05T14:24:37.291Z",
+      "location": "London, UK",
+      "maxAttendees": 50,
+      "bookedSlots": 50,
+      "creatorId": "sys",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978",
+      "category": "Design"
+    },
+    {
+      "id": "evt_3",
+      "title": "React Advanced Patterns",
+      "description": "A deep dive into advanced React patterns and performance optimization.",
+      "date": "2026-04-24T14:24:37.291Z",
+      "location": "Online",
+      "maxAttendees": 1000,
+      "bookedSlots": 401,
+      "creatorId": "sys",
+      "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee",
+      "category": "Technology"
+    },
+    {
+      "id": "evt_d88614d",
+      "title": "Startup Summit ",
+      "description": "Stratup Program ",
+      "location": "Virtual",
+      "date": "2026-04-25T06:30:00.000Z",
+      "maxAttendees": 500,
+      "category": "Technology",
+      "imageUrl": "https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=640&q=75 640w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=750&q=75 750w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=828&q=75 828w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=1080&q=75 1080w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=1200&q=75 1200w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=1920&q=75 1920w",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_iipnaxg",
+      "title": "Pottery Class ",
+      "description": "Pottery Class ",
+      "location": "Virtual",
+      "date": "2026-04-25T07:31:00.000Z",
+      "maxAttendees": 100,
+      "category": "Technology",
+      "imageUrl": "https://www.tripadvisor.in/AttractionProductReview-g293734-d17686458-Lamsaty_Pottery_Workshop_with_Moroccan_Tea-Marrakech_Marrakech_Safi.html",
+      "creatorId": "usr_d32vc2f",
+      "bookedSlots": 1
+    },
+    {
+      "id": "evt_tvguq9p",
+      "title": "AI",
+      "description": "ai sumiit ",
+      "location": "Virtual",
+      "date": "2026-04-25T12:30:00.000Z",
+      "maxAttendees": 10,
+      "category": "Technology",
+      "imageUrl": "https://www.tripadvisor.in/AttractionProductReview-g293734-d17686458-Lamsaty_Pottery_Workshop_with_Moroccan_Tea-Marrakech_Marrakech_Safi.html",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_rk7x3nl",
+      "title": "AUTOSHIFT1",
+      "description": "New Technology in automobile",
+      "location": "Berlin",
+      "date": "2026-04-01T14:07:00.000Z",
+      "maxAttendees": 100,
+      "category": "General",
+      "imageUrl": "https://imgd.aeplcdn.com/1920x1080//n/cw/ec/138917/infographics0.png?isig=1&wm=0&q=75",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_pt3cvv1",
+      "title": "Techno Rescaling",
+      "description": "Techno Rescaling",
+      "location": "New Jersy",
+      "date": "2026-04-30T05:31:00.000Z",
+      "maxAttendees": 100,
+      "category": "Technology",
+      "imageUrl": "https://voisplanet.com/public/assets/images/articles/Frost_&_Sullivan.jpg",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_lp5aneh",
+      "title": "ndm,da",
+      "description": "dss",
+      "location": "place",
+      "date": "2026-04-30T15:01:00.000Z",
+      "maxAttendees": 100,
+      "category": "Technology",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_it4xeqb",
+      "title": "Graphics Design ",
+      "description": "Graphic Desinger is assemble ",
+      "location": "Paris ",
+      "date": "2026-04-30T12:30:00.000Z",
+      "maxAttendees": 120,
+      "category": "Technology",
+      "imageUrl": "https://www.sessions.edu/notes-on-design/how-to-become-a-graphic-designer/",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_b0r0ogs",
+      "title": "Backend Devloepr Summit",
+      "description": "BAckend Developer Assesmble",
+      "location": "Rusia ",
+      "date": "2026-04-30T10:24:00.000Z",
+      "maxAttendees": 200,
+      "category": "Technology",
+      "imageUrl": "https://kvadrat.az/uploads/articles/674b66d290fcd.jpg.pagespeed.ce.ukJuXEOkOy.jpg",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 1
+    },
+    {
+      "id": "evt_ilnb3dm",
+      "title": "w2",
+      "description": "dwd",
+      "location": "eewe",
+      "date": "2026-04-25T11:13:00.000Z",
+      "maxAttendees": 10,
+      "category": "General",
+      "imageUrl": "https://voisplanet.com/public/assets/images/articles/Frost_&_Sullivan.jpg",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_m8ls3nw",
+      "title": "pooo",
+      "description": "p",
+      "location": "Berlin",
+      "date": "2026-04-25T14:16:00.000Z",
+      "maxAttendees": 70,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_adp3830",
+      "title": "jkejkejk ",
+      "description": "kj",
+      "location": "wewe",
+      "date": "2026-04-30T15:18:00.000Z",
+      "maxAttendees": 29202,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_07yx1h7",
+      "title": "pidnb",
+      "description": "ikkki",
+      "location": "NEw york",
+      "date": "2026-04-04T11:41:00.000Z",
+      "maxAttendees": 120,
+      "category": "General",
+      "imageUrl": "https://voisplanet.com/public/assets/images/articles/Frost_&_Sullivan.jpg",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_7e8eq9q",
+      "title": "wewewewwwe",
+      "description": "hkkjh",
+      "location": "Rusia ",
+      "date": "2026-04-24T16:52:00.000Z",
+      "maxAttendees": 22,
+      "category": "General",
+      "imageUrl": "https://imgd.aeplcdn.com/1920x1080//n/cw/ec/138917/infographics0.png?isig=1&wm=0&q=75",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_enjvjhj",
+      "title": "swdsds",
+      "description": "dsds",
+      "location": "sdsd",
+      "date": "2026-04-25T15:04:00.000Z",
+      "maxAttendees": 2232,
+      "category": "23",
+      "imageUrl": "https://yourstory.com/mystory/top-ten-startup-ideas-online-entrepreneurs",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_0rdy83g",
+      "title": "polpc ",
+      "description": "ppfnfn",
+      "location": "Rusia ",
+      "date": "2026-04-30T15:20:00.000Z",
+      "maxAttendees": 1200,
+      "category": "Technology",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_716a9sn",
+      "title": "ndcndnd",
+      "description": "dmsmsdm",
+      "location": "NEw york",
+      "date": "2026-04-03T15:25:00.000Z",
+      "maxAttendees": 121,
+      "category": "General",
+      "imageUrl": "https://voisplanet.com/article/e-waste-recycling-technology-helps-india-mission-advance",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_m6vpk34",
+      "title": "232",
+      "description": "232",
+      "location": "Virtual",
+      "date": "2026-04-25T20:24:00.000Z",
+      "maxAttendees": 223,
+      "category": "Technology",
+      "imageUrl": "https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=640&q=75 640w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=750&q=75 750w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=828&q=75 828w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=1080&q=75 1080w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&crop=faces&ar=16%3A9&format=auto&w=1200&q=75 1200w, https://images.yourstory.com/cs/1/03aa12b0945511eab8a52d2650acbc2a/startup-ideas-compressed-1024x597-1590396673661.jpg?mode=fit&cr",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_xevr2me",
+      "title": "123",
+      "description": "p",
+      "location": "New Jersy",
+      "date": "2026-05-01T15:39:00.000Z",
+      "maxAttendees": 120,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_nbm93bb",
+      "title": "queen ",
+      "description": "k",
+      "location": "pine",
+      "date": "2026-05-07T15:40:00.000Z",
+      "maxAttendees": 232,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_7w3fnp2",
+      "title": "11",
+      "description": "22",
+      "location": "pune",
+      "date": "2026-04-23T16:15:00.000Z",
+      "maxAttendees": 200,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_xwhlbz0",
+      "title": "2222",
+      "description": "pok",
+      "location": "pune",
+      "date": "2026-05-03T16:16:00.000Z",
+      "maxAttendees": 200,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_un1kc47",
+      "title": "3333",
+      "description": "ind",
+      "location": "nsk",
+      "date": "2026-05-07T16:16:00.000Z",
+      "maxAttendees": 200,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_atsmgaq",
+      "title": "444",
+      "description": "444",
+      "location": "bhu",
+      "date": "2026-04-23T16:16:00.000Z",
+      "maxAttendees": 300,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_hk198ut",
+      "title": "555",
+      "description": "qwertyuiop",
+      "location": "pune",
+      "date": "2026-05-07T16:20:00.000Z",
+      "maxAttendees": 20,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_ikl48dp",
+      "title": "777",
+      "description": "zxcvbn",
+      "location": "jmumbai",
+      "date": "2026-05-10T16:20:00.000Z",
+      "maxAttendees": 20,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_t1nnd44",
+      "title": "2",
+      "description": "uioop",
+      "location": "pune",
+      "date": "2026-05-10T09:20:00.000Z",
+      "maxAttendees": 11,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_gunk7wq",
+      "title": "23",
+      "description": "swsws",
+      "location": "kon",
+      "date": "2026-05-03T06:21:00.000Z",
+      "maxAttendees": 121,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_h6l0r5m",
+      "title": "pop",
+      "description": "93093209",
+      "location": "bol",
+      "date": "2026-05-06T12:25:00.000Z",
+      "maxAttendees": 123,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_r05ml7s",
+      "title": "adsad",
+      "description": "sdsa",
+      "location": "Pune",
+      "date": "2026-04-24T06:27:00.000Z",
+      "maxAttendees": -8,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_3ezi3kr",
+      "title": "89",
+      "description": "podpd",
+      "location": "OEPOE",
+      "date": "2026-05-02T06:27:00.000Z",
+      "maxAttendees": 11,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    },
+    {
+      "id": "evt_85vjqsf",
+      "title": "90",
+      "description": "KQKJWQ",
+      "location": "bom",
+      "date": "2026-05-02T12:28:00.000Z",
+      "maxAttendees": 58,
+      "category": "General",
+      "creatorId": "usr_7xew4ut",
+      "bookedSlots": 0
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_13b1trf",
+      "eventId": "evt_1",
+      "userId": "usr_7xew4ut",
+      "createdAt": "2026-04-21T14:24:50.196Z"
+    },
+    {
+      "id": "bkg_qnq0t5u",
+      "eventId": "evt_3",
+      "userId": "usr_d32vc2f",
+      "createdAt": "2026-04-22T07:49:39.402Z"
+    },
+    {
+      "id": "bkg_c7c4pbd",
+      "eventId": "evt_iipnaxg",
+      "userId": "usr_7xew4ut",
+      "createdAt": "2026-04-22T07:51:38.287Z"
+    },
+    {
+      "id": "bkg_2om2uce",
+      "eventId": "evt_b0r0ogs",
+      "userId": "usr_d32vc2f",
+      "createdAt": "2026-04-23T10:29:22.990Z"
+    }
+  ]
+}
